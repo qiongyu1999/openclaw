@@ -1,0 +1,44 @@
+{
+  "name": "openclaw",
+  "version": "0.1.0",
+  "description": "The open-source, hackable Claude Code client",
+  "main": "dist/index.js",
+  "bin": {
+    "openclaw": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "ai",
+    "cli",
+    "agent",
+    "workflow",
+    "open-source"
+  ],
+  "author": "OpenClaw Contributors",
+  "license": "MIT",
+  "homepage": "https://github.com/qiongyu1999/openclaw#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qiongyu1999/openclaw.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qiongyu1999/openclaw/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
